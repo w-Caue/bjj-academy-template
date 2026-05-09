@@ -14,8 +14,7 @@ Ele conta com um design moderno, seções informativas e foco em experiência do
 - Página inicial moderna
 - Sessão sobre a academia
 - História da equipe
-- Área de professores/instrutores
-- Planos e horários
+- Planos
 - Sessão de contato
 - Layout responsivo
 - Animações e efeitos visuais
@@ -61,13 +60,13 @@ Adicione aqui imagens ou GIFs do projeto.
 Clone o repositório:
 
 ```bash
-git clone https://github.com/seu-usuario/warriors-jiujitsu.git
+git clone https://github.com/w-Caue/bjj-academy-template.git
 ```
 
 Acesse a pasta:
 
 ```bash
-cd warriors-jiujitsu
+cd bjj-academy-template
 ```
 
 Abra o arquivo `index.html` no navegador.
@@ -88,7 +87,7 @@ O projeto pode ser hospedado facilmente no GitHub Pages.
 Após alguns minutos, o site estará disponível em:
 
 ```bash
-https://seu-usuario.github.io/warriors-jiujitsu
+https://seu-usuario.github.io/bjj-academy-template
 ```
 
 ---
