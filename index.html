@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet"> -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap"
+        rel="stylesheet">
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <title>WarriorS</title>
+
+    <style>
+        * {
+            scroll-behavior: smooth;
+            font-family: "Chakra Petch", sans-serif;
+            /* font-weight: 400; */
+            /* font-style: normal; */
+        }
+    </style>
+
+</head>
+
+<body class=" font-bold text-gray-700 tracking-widest uppercase">
+    <header id="home">
+        <nav
+            class="fixed z-10 w-full text-black bg-white px-4 py-2 flex justify-center md:justify-between items-center">
+            <div class="">
+                <img class="w-32" src="img/warrios.svg" alt="logo">
+            </div>
+
+            <ol class="hidden md:flex gap-10">
+                <li>
+                    <a href="#home" class="hover:text-blue-500 hover:underline underline-offset-4 decoration-2">
+                        Home
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#structure" class="hover:text-blue-500 hover:underline underline-offset-4 decoration-2">
+                        Estrutura
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#contact" class="hover:text-blue-500 hover:underline underline-offset-4 decoration-2">
+                        Contato
+                    </a>
+                </li>
+            </ol>
+
+            <button
+                class="hidden md:block text-black text-sm uppercase bg-gray-200 px-4 py-2 rounded cursor-pointer transition-all hover:scale-95">
+                Agendar Aula
+            </button>
+        </nav>
+
+        <div class="relative">
+            <img class="w-full object-cover hidden sm:block" src="/img/back.svg" alt="back">
+            <img class="w-full object-cover block sm:hidden" src="/img/back-mob.png" alt="back-mobile">
+
+            <div class="absolute inset-0 bg-gray-900/30"></div>
+
+            <div class="absolute inset-0 flex flex-col items-center justify-center lg:gap-10">
+                <h1 class="text-white text-4xl  lg:text-8xl">Bem vindo a Worrios</h1>
+
+                <button
+                    class="text-xs lg:text-xl uppercase bg-white px-4 py-2 rounded cursor-pointer transition-all hover:scale-95">
+                    Agendar Aula
+                </button>
+            </div>
+        </div>
+
+    </header>
+
+    <section class="py-22 bg-gray-100">
+        <div class="flex md:flex-row flex-col items-center justify-center md:gap-22 gap-10 w-full">
+            <img class="w-56 md:w-96" src="img/warrios.svg" alt="logo">
+
+            <div class="text-gray-900 text-xs md:text-lg md:w-1/2 space-y-5 mx-7">
+                <h1 class="p-2">
+                    A Warriors Jiu-Jitsu nasceu de uma ideia simples, mas poderosa: despertar o espírito de luta que
+                    existe dentro de cada pessoa.
+                </h1>
+
+                <p class="bg-white rounded p-2">
+                    Fundada em 2012 por um faixa-preta determinado a ir além do ensino tradicional, a Warriors começou
+                    em um espaço modesto, onde cada treino era movido por esforço, disciplina e vontade de evoluir.
+                    Desde o início, o propósito sempre foi claro: formar não apenas lutadores, mas verdadeiros
+                    guerreiros dentro e fora do tatame.
+                </p>
+
+                <h1 class="p-2">
+                    Porque na Warriors, você não apenas aprende Jiu-Jitsu.
+                    Você se torna um guerreiro.
+                </h1>
+            </div>
+        </div>
+    </section>
+
+    <section class="my-22 hidden md:block">
+        <div class="flex flex-col items-center gap-2 mb-4">
+            <h1 class="text-center text-3xl text-gray-800">Nossa loja</h1>
+            <div class="w-22 bg-gray-400 p-[2px] rounded"></div>
+        </div>
+
+        <div class="flex justify-center gap-22">
+            <div class="w-72 border-b-2 border-gray-300">
+                <img class="object-cover rounded" src="img/loja/1.png" alt="1">
+
+                <div class="mx-2 p-2">
+                    <h1 class="text-gray-500">Kimono preto bordado</h1>
+
+                    <p class="text-lg">R$200,00</p>
+                </div>
+
+                <div class="flex justify-center my-2">
+                    <button
+                        class="uppercase text-blue-500 bg-gray-100 px-4 py-2 rounded cursor-pointer transition-all hover:scale-95">
+                        Comprar
+                    </button>
+                </div>
+            </div>
+
+            <div class="w-72 border-b-2 border-gray-300">
+                <img class="object-cover rounded" src="img/loja/2.png" alt="2">
+
+                <div class="mx-2 p-2">
+                    <h1 class="text-gray-500">Kimono branco bordado</h1>
+
+                    <p class="text-lg">R$200,00</p>
+                </div>
+
+                <div class="flex justify-center my-2">
+                    <button
+                        class="uppercase text-blue-500 bg-gray-100 px-4 py-2 rounded cursor-pointer transition-all hover:scale-95">
+                        Comprar
+                    </button>
+                </div>
+            </div>
+
+            <div class="w-72 border-b-2 border-gray-300">
+                <img class="object-cover rounded" src="img/loja/3.png" alt="3">
+
+                <div class="mx-2 p-2">
+                    <h1 class="text-gray-500">Kimono azul bordado</h1>
+
+                    <p class="text-lg">R$200,00</p>
+                </div>
+
+                <div class="flex justify-center my-2">
+                    <button
+                        class="uppercase text-blue-500 bg-gray-100 px-4 py-2 rounded cursor-pointer transition-all hover:scale-95">
+                        Comprar
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="structure" class="my-22">
+        <div class="flex flex-col items-center gap-2 mb-4">
+            <h1 class="text-center text-3xl text-gray-800">Estrutura da Warriors</h1>
+            <div class="w-22 bg-gray-400 p-[2px] rounded"></div>
+        </div>
+
+        <div class="grid grid-cols-2">
+            <img src="img/local/1.png" alt="1">
+            <img src="img/local/2.png" alt="2">
+            <img src="img/local/3.png" alt="3">
+            <img src="img/local/4.png" alt="4">
+        </div>
+    </section>
+
+    <section class="my-32 container m-auto bg-gray-100 rounded-md p-7">
+        <div class="flex flex-col gap-2 mb-4">
+            <h1 class="text-3xl text-gray-800">Planos</h1>
+            <div class="w-22 bg-gray-400 p-[2px] rounded"></div>
+        </div>
+
+        <div class="flex md:flex-row flex-col justify-center items-start gap-10">
+            <div class="flex flex-col items-center bg-white p-4 w-96 rounded">
+                <p class="text-2xl text-blue-600">Plano Mensal</p>
+                <span class="text-gray-500">individual</span>
+
+                <h1 class="text-2xl mt-4">R$<span class="text-5xl">120</span>/mês</h1>
+
+                <ul class="mt-10 mb-6 space-y-2">
+                    <li class="flex items-center text-green-400">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-check-icon lucide-check">
+                            <path d="M20 6 9 17l-5-5" />
+                        </svg>
+
+                        <span>Acesso a todas as aulas</span>
+                    </li>
+                    <li class="flex items-center text-green-400">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-check-icon lucide-check">
+                            <path d="M20 6 9 17l-5-5" />
+                        </svg>
+
+                        <span>Metodologia exclusiva</span>
+                    </li>
+                </ul>
+
+                <button
+                    class="text-md uppercase bg-gray-200 px-4 py-2 rounded cursor-pointer transition-all hover:scale-95">
+                    Inscrever
+                </button>
+            </div>
+
+            <div class="flex flex-col items-center bg-white p-4 w-96 rounded">
+                <p class="text-2xl text-blue-600">Plano Recorrente</p>
+                <span class="text-gray-500">Recorrente</span>
+
+                <h1 class="text-2xl mt-4">R$<span class="text-5xl">100</span>/mês</h1>
+
+                <ul class="mt-10 mb-6 space-y-2">
+                    <li class="flex items-center text-green-400">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-check-icon lucide-check">
+                            <path d="M20 6 9 17l-5-5" />
+                        </svg>
+
+                        <span>Acesso a todas as aulas</span>
+                    </li>
+                    <li class="flex items-center text-green-400">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-check-icon lucide-check">
+                            <path d="M20 6 9 17l-5-5" />
+                        </svg>
+
+                        <span>Metodologia exclusiva</span>
+                    </li>
+                    <li class="flex items-center text-green-400">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-check-icon lucide-check">
+                            <path d="M20 6 9 17l-5-5" />
+                        </svg>
+
+                        <span>Taxa de inscrição: R$ 400 (ganha um kimono)</span>
+                    </li>
+                    <li class="flex items-center text-green-400">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-check-icon lucide-check">
+                            <path d="M20 6 9 17l-5-5" />
+                        </svg>
+
+                        <span>Sem comprometer limite do cartão</span>
+                    </li>
+                    <li class="flex items-center text-green-400">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-check-icon lucide-check">
+                            <path d="M20 6 9 17l-5-5" />
+                        </svg>
+
+                        <span>6 meses de fidelidade</span>
+                    </li>
+                    <li class="flex items-center text-green-400">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-check-icon lucide-check">
+                            <path d="M20 6 9 17l-5-5" />
+                        </svg>
+
+                        <span>Cancelamento 30 dias antes</span>
+                    </li>
+                </ul>
+
+                <button
+                    class="text-md uppercase bg-gray-200 px-4 py-2 rounded cursor-pointer transition-all hover:scale-95">
+                    Inscrever
+                </button>
+            </div>
+
+            <div class="flex flex-col items-center bg-white p-4 w-96 rounded">
+                <p class="text-2xl text-blue-600">Plano Anual</p>
+                <span class="text-gray-500">12x de</span>
+
+                <h1 class="text-2xl mt-4">R$<span class="text-5xl">80</span>/mês</h1>
+
+                <ul class="mt-10 mb-6 space-y-2">
+                    <li class="flex items-center text-green-400">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-check-icon lucide-check">
+                            <path d="M20 6 9 17l-5-5" />
+                        </svg>
+
+                        <span>Acesso a todas as aulas</span>
+                    </li>
+                    <li class="flex items-center text-green-400">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-check-icon lucide-check">
+                            <path d="M20 6 9 17l-5-5" />
+                        </svg>
+
+                        <span>Metodologia exclusiva</span>
+                    </li>
+                    <li class="flex items-center text-green-400">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-check-icon lucide-check">
+                            <path d="M20 6 9 17l-5-5" />
+                        </svg>
+
+                        <span>Taxa de inscrição: R$ 400 (ganha um kimono)</span>
+                    </li>
+                </ul>
+
+                <button
+                    class="text-md uppercase bg-gray-200 px-4 py-2 rounded cursor-pointer transition-all hover:scale-95">
+                    Inscrever
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="mx-auto w-full px-4 py-2 bg-gray-100 rounded">
+            <div class="grid sm:grid-cols-2">
+                <div class="mb-6 md:mb-0">
+                    <a href="https://flowbite.com/" class="flex items-center">
+                        <img src="img/warrios.svg" class="h-16 me-3" alt="FlowBite Logo" />
+                    </a>
+
+                    <div class="text-gray-900 space-y-4 text-xs sm:w-2/3 mt-4">
+                        <h1>
+                            Hoje, a academia segue firme em sua missão: criar um ambiente onde qualquer pessoa possa
+                            treinar,
+                            evoluir e se tornar mais forte — física e mentalmente.
+                        </h1>
+
+                        <p>
+                            Porque na Warriors, você não apenas aprende Jiu-Jitsu.
+                            Você se torna um guerreiro.
+                        </p>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-8 sm:gap-6 sm:grid-cols-5">
+                    <div>
+                        <h2 class="mb-6 text-sm font-semibold text-heading uppercase">Entre em contato</h2>
+                        <ul class="text-body font-medium">
+                            <li>
+                                <a href="https://discord.gg/4eeurUVvTy" class="hover:underline">Whatsapp</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h2 class="mb-6 text-sm font-semibold text-heading uppercase">
+                            Siga-nos</h2>
+                        <ul class="text-body font-medium">
+                            <li class="mb-4">
+                                <a href="https://github.com/themesberg/flowbite" class="hover:underline ">Instagram</a>
+                            </li>
+                            <li class="mb-4">
+                                <a href="https://github.com/themesberg/flowbite" class="hover:underline ">Facebook</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="col-span-3">
+                        <iframe class="w-full h-72 rounded"
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7962.740228492828!2d-38.575846636042264!3d-3.729236984915986!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7c7497fe18f3641%3A0xc627d6cc89d648d2!2sPresidente%20Kennedy%2C%20Fortaleza%20-%20CE!5e0!3m2!1spt-BR!2sbr!4v1778094987294!5m2!1spt-BR!2sbr"
+                            style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
