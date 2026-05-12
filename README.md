@@ -1,6 +1,6 @@
-# 🥋 Warriors Jiu-Jitsu
+# 🥋 Seven Jiu-Jitsu
 
-Bem-vindo ao repositório do **Warriors Jiu-Jitsu**, um projeto de site desenvolvido como template para uma academia de jiu-jitsu fictícia. O objetivo do projeto é apresentar uma interface moderna, responsiva e com visual inspirado na disciplina, força e tradição do jiu-jitsu.
+Bem-vindo ao repositório do **Seven Jiu-Jitsu**, um projeto de site desenvolvido como template para uma academia de jiu-jitsu fictícia. O objetivo do projeto é apresentar uma interface moderna, responsiva e com visual inspirado na disciplina, força e tradição do jiu-jitsu.
 
 ---
 
@@ -43,10 +43,9 @@ Adicione aqui imagens ou GIFs do projeto.
 ## 📂 Estrutura do Projeto
 
 ```bash
-📦 warriors-jiujitsu
+📦 Seven-jiujitsu
  ┣ 📂 assets
- ┃ ┣ 📂 images
- ┃ ┗ 📂 icons
+ ┃ ┣ 📂 img
  ┣ 📂 css
  ┣ 📂 js
  ┣ 📜 index.html
@@ -92,9 +91,9 @@ https://seu-usuario.github.io/bjj-academy-template
 
 ---
 
-## 🥋 Sobre a Warriors
+## 🥋 Sobre a Seven
 
-A **Warriors Jiu-Jitsu** nasceu com o propósito de formar atletas disciplinados dentro e fora dos tatames. Inspirada na filosofia do jiu-jitsu tradicional, a academia valoriza respeito, evolução constante e espírito de equipe.
+A **Seven Jiu-Jitsu** nasceu com o propósito de formar atletas disciplinados dentro e fora dos tatames. Inspirada na filosofia do jiu-jitsu tradicional, a academia valoriza respeito, evolução constante e espírito de equipe.
 
 ---
 
